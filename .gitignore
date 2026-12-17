@@ -1,0 +1,10 @@
+data
+cache/
+results/
+*.zip
+*.csv
+*.xlsx
+*.pt
+__pycache__/
+.venv/
+*.log
