@@ -1,0 +1,25 @@
+{
+  "sha256": "e76c93121ba880fffad0ddd9db4017bd693ce63b971ebfa249933b43aeb9206c",
+  "bytes": 1549034,
+  "training": 20000,
+  "queries": 19858,
+  "catalog": 50000,
+  "count": 10,
+  "prev_sha256": "73f274c47af71ba8fde6e802db803f27212ee99b818d3133a8892b2c3568e712",
+  "mean_retained": 9.216033840265888,
+  "unchanged_sets": 7339,
+  "same_first": 0.9229026085204955,
+  "seen_top10": 0.3587269614261255,
+  "ref_mass_v2": 0.4625344736888623,
+  "ref_mass_final": 0.4676776581636324,
+  "distinct_first": 18365,
+  "cpu_match": true,
+  "params": [
+    0.5,
+    0,
+    0.85,
+    0.7,
+    0,
+    1
+  ]
+}

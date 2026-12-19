@@ -1,0 +1,6 @@
+{
+  "date_kst":"2026-12-19", "metric":"Public Recall@10", "score":0.87511,
+  "previous":0.87189, "delta":0.00322, "rank":17, "previous_rank":19, "tenth":0.88256, "leader":0.91157,
+  "file_submitted_by_user":"V3_e76c93121ba8_2022320074_final.csv",
+  "file_delivered":"2022320074_final.csv", "private_score":null
+}

@@ -1,10 +1,13 @@
-data
-cache/
-results/
-*.zip
-*.csv
-*.xlsx
-*.pt
+# The project archive and generated work files are local.
 __pycache__/
-.venv/
+*.py[cod]
+*.zip
+*.npz
+*.npy
+*.pt
+*.pkl
+*.csv
+*.so
 *.log
+run/
+.ipynb_checkpoints/

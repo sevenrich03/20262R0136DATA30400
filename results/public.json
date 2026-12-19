@@ -1,0 +1,20 @@
+{
+  "competition": "big-data-analysis-final-project-1",
+  "metric": "Public Recall@10",
+  "date_kst": "2026-12-19",
+  "status": "Complete",
+  "submission_type": "Private Kaggle notebook output CSV",
+  "file": "2022320074_final.csv",
+  "bytes": 1549034,
+  "sha256": "63ad1854186cbc7c7c6caf7580c762ea0714aee541d528617e4424c192a960b1",
+  "rows_without_header": 19858,
+  "public_score": 0.84842,
+  "previous_best": 0.73129,
+  "public_score_difference": 0.11713,
+  "public_rank_observed": 30,
+  "public_leader_observed": 0.91157,
+  "public_rank_10_observed": 0.88256,
+  "private_score": null,
+  "manual_selections_changed": false,
+  "new_submissions": 1
+}

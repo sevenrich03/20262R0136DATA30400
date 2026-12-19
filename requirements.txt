@@ -1,7 +1,11 @@
-numpy==2.3.5
-scipy==1.17.0
-scikit-learn==1.8.0
-torch==2.8.0
-sparse-dot-topn==1.1.5
+# Install the CUDA-enabled PyTorch build first. This was tested on Colab's cu130 build.
+torch==2.14.1
+numpy==2.4.6
+scipy==1.16.3
+scikit-learn==1.6.1
 lightgbm==4.6.0
-threadpoolctl==3.6.0
+pandas==2.2.3
+transformers==4.48.3
+safetensors==0.8.0
+tokenizers==0.21.4
+huggingface_hub==0.36.2
