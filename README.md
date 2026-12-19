@@ -48,13 +48,13 @@ Public Kaggle Recall@10:
 
 ## Environment
 
-- Python
-- PyTorch
-- Transformers
-- LightGBM
-- CUDA-enabled GPU (A100 40GB used for training)
+- Linux with Python 3.13 (3.13.18 used for training)
+- NVIDIA CUDA GPU with BF16 support (A100 40 GB used for training)
+- CUDA-enabled PyTorch (2.14.1+cu130 in the original environment)
+- C++17 compiler with OpenMP support (g++)
+- Transformers, LightGBM, and other dependencies pinned in `requirements.txt`
 
-Install dependencies:
+Install the CUDA-enabled PyTorch build suitable for your driver first, then install dependencies:
 
 ```bash
 pip install -r requirements.txt
